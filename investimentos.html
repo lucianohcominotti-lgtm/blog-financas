@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Investimentos - FinançasPro</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header>
+        <div class="header-container">
+            <div class="logo">Finanças<span>Pro</span></div>
+
+            <button class="menu-toggle" onclick="toggleMenu()" aria-label="Abrir menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <nav id="menu-nav">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="investimentos.html" class="ativo">Investimentos</a></li>
+                    <li><a href="economia-domestica.html">Economia Doméstica</a></li>
+                    <li><a href="mercado.html">Mercado</a></li>
+                    <li><a href="contato.html">Contato</a></li>
+                </ul>
+            </nav>
+        </div>
+        <div class="overlay-menu" id="overlay-menu" onclick="toggleMenu()"></div>
+    </header>
+
+    <main>
+        <section class="page-banner">
+            <h1>Investimentos</h1>
+            <p>Estratégias e dicas pra fazer seu dinheiro trabalhar por você</p>
+        </section>
+
+        <article class="conteudo-pagina">
+
+            <div class="img-destaque-wrapper">
+                <div class="img-placeholder img-investimentos">
+                    <svg class="icone-svg" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <polyline points="10,80 30,55 50,65 70,30 90,20" stroke="white" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+                        <polyline points="75,20 90,20 90,35" stroke="white" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+                        <line x1="10" y1="90" x2="90" y2="90" stroke="rgba(255,255,255,0.4)" stroke-width="2"/>
+                        <line x1="10" y1="10" x2="10" y2="90" stroke="rgba(255,255,255,0.4)" stroke-width="2"/>
+                        <circle cx="30" cy="55" r="4" fill="rgba(233,69,96,0.8)"/>
+                        <circle cx="50" cy="65" r="4" fill="rgba(233,69,96,0.8)"/>
+                        <circle cx="70" cy="30" r="4" fill="rgba(233,69,96,0.8)"/>
+                        <circle cx="90" cy="20" r="4" fill="rgba(233,69,96,0.8)"/>
+                    </svg>
+                </div>
+            </div>
+
+            <h2>Por onde começar</h2>
+            <p>
+                Antes de sair colocando dinheiro em qualquer coisa, o primeiro passo é entender a sua situação financeira atual. Quanto você ganha, quanto gasta, quanto sobra no final do mês. Parece básico, mas muita gente pula essa etapa e acaba investindo dinheiro que vai precisar no mês seguinte.
+            </p>
+            <p>
+                Depois de ter essa clareza, o ideal é montar uma reserva de emergência. Algo entre três e seis meses do seu custo de vida, guardado em algum lugar com liquidez diária, tipo Tesouro Selic ou um CDB de liquidez diária. Essa reserva é sua rede de segurança e precisa existir antes de qualquer investimento mais arrojado.
+            </p>
+
+            <h2>Renda fixa: o começo seguro</h2>
+            <p>
+                Pra quem está começando, a renda fixa é o caminho mais tranquilo. Você empresta dinheiro pro governo ou pra um banco e recebe de volta com juros. É simples assim. As opções mais comuns são:
+            </p>
+            <ul>
+                <li><strong>Tesouro Direto</strong> - títulos do governo federal, considerados os mais seguros do país. O Tesouro Selic é ótimo pra reserva de emergência, enquanto o Tesouro IPCA protege contra a inflação no longo prazo.</li>
+                <li><strong>CDB</strong> - Certificado de Depósito Bancário. Você empresta dinheiro pro banco e ele te paga juros. Tem proteção do FGC até 250 mil reais por instituição.</li>
+                <li><strong>LCI e LCA</strong> - parecidos com CDB, mas isentos de imposto de renda pra pessoa física. A desvantagem é que geralmente exigem um valor mínimo maior e têm prazos de carência.</li>
+            </ul>
+
+            <div class="info-box">
+                <p>"O melhor investimento é aquele que você entende. Não adianta correr atrás de rentabilidade sem saber o risco que está assumindo."</p>
+            </div>
+
+            <h2>Renda variável: quando você estiver pronto</h2>
+            <p>
+                Depois de ter sua reserva montada e alguma experiência com renda fixa, aí sim faz sentido olhar pra renda variável. Aqui entram as ações, fundos imobiliários e ETFs.
+            </p>
+            <p>
+                Ações representam um pedaço de uma empresa. Quando você compra uma ação da Petrobras, por exemplo, você vira sócio da empresa, mesmo que em proporção minúscula. O retorno pode ser maior do que na renda fixa, mas o risco também é. O preço oscila todo dia e você precisa ter estômago pra ver seu patrimônio subir e descer sem entrar em pânico.
+            </p>
+            <p>
+                Fundos imobiliários são uma forma acessível de investir em imóveis sem precisar comprar um apartamento. Você recebe rendimentos mensais, geralmente isentos de IR, e pode comprar e vender cotas na bolsa como se fossem ações. É uma alternativa interessante pra quem quer renda passiva.
+            </p>
+
+            <h2>Erros que eu vejo as pessoas cometendo</h2>
+            <ol>
+                <li><strong>Investir sem reserva de emergência</strong> - qualquer imprevisto te obriga a resgatar tudo, muitas vezes no prejuízo.</li>
+                <li><strong>Seguir dica de influencer</strong> - ninguém vai se importar mais com o seu dinheiro do que você mesmo. Estude antes de seguir qualquer recomendação.</li>
+                <li><strong>Querer resultados rápidos</strong> - investimento é maratona, não sprint. Consistência importa mais do que timing.</li>
+                <li><strong>Não diversificar</strong> - colocar tudo em um só ativo é receita pra dor de cabeça. Espalhe seus investimentos.</li>
+                <li><strong>Ignorar taxas e impostos</strong> - aquele fundo com taxa de 2% ao ano vai comer boa parte do seu rendimento no longo prazo.</li>
+            </ol>
+
+            <h2>Quanto investir por mês</h2>
+            <p>
+                Não existe valor mínimo certo. O Tesouro Direto aceita aportes a partir de 30 reais. O importante é criar o hábito. Se você consegue separar 100, 200, 500 reais por mês, ótimo. Com o tempo você vai aumentando conforme sua renda cresce ou suas despesas diminuem.
+            </p>
+            <p>
+                Uma regra que eu gosto é a do 50-30-20: 50% da renda pra necessidades, 30% pra desejos e 20% pra investir. Não precisa seguir à risca, mas é um bom norte pra organizar as prioridades.
+            </p>
+        </article>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 FinançasPro. Todos os direitos reservados.</p>
+    </footer>
+
+    <script>
+        function toggleMenu() {
+            var nav = document.getElementById('menu-nav');
+            var overlay = document.getElementById('overlay-menu');
+            nav.classList.toggle('aberto');
+            overlay.classList.toggle('visivel');
+        }
+    </script>
+
+</body>
+</html>

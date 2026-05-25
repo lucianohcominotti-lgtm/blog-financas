@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FinançasPro - Seu Blog de Finanças Pessoais</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header>
+        <div class="header-container">
+            <div class="logo">Finanças<span>Pro</span></div>
+
+            <button class="menu-toggle" onclick="toggleMenu()" aria-label="Abrir menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <nav id="menu-nav">
+                <ul>
+                    <li><a href="index.html" class="ativo">Home</a></li>
+                    <li><a href="investimentos.html">Investimentos</a></li>
+                    <li><a href="economia-domestica.html">Economia Doméstica</a></li>
+                    <li><a href="mercado.html">Mercado</a></li>
+                    <li><a href="contato.html">Contato</a></li>
+                </ul>
+            </nav>
+        </div>
+        <div class="overlay-menu" id="overlay-menu" onclick="toggleMenu()"></div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="hero-content">
+                <h1>Assuma o controle das suas <span>finanças</span></h1>
+                <p>Dicas práticas, análises de mercado e estratégias de investimento pra quem quer fazer o dinheiro render de verdade.</p>
+                <a href="#destaques" class="hero-btn">Ver Conteúdos</a>
+            </div>
+        </section>
+
+        <section class="sobre-blog">
+            <h2>Sobre o Blog</h2>
+            <p>
+                O FinançasPro nasceu da vontade de simplificar o mundo das finanças. Muita gente acha que investir é coisa de especialista ou que organizar as contas de casa é impossível. Aqui eu mostro que não precisa ser assim. O blog traz conteúdos diretos sobre investimentos, economia do dia a dia e o que acontece no mercado financeiro, tudo com uma linguagem acessível e sem enrolação.
+            </p>
+            <p>
+                Meu objetivo é ajudar você a tomar decisões mais inteligentes com o seu dinheiro, seja pra montar uma reserva de emergência, começar a investir ou simplesmente gastar menos do que ganha. Cada artigo é pensado pra trazer algo prático que você possa aplicar na sua vida agora.
+            </p>
+        </section>
+
+        <section class="destaques" id="destaques">
+            <h2>Conteúdos em Destaque</h2>
+
+            <div class="cards-grid">
+
+                <a href="investimentos.html" class="card">
+                    <div class="card-img-container">
+                        <div class="img-placeholder img-investimentos">
+                            <svg class="icone-svg" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <polyline points="10,80 30,55 50,65 70,30 90,20" stroke="white" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+                                <polyline points="75,20 90,20 90,35" stroke="white" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+                                <line x1="10" y1="90" x2="90" y2="90" stroke="rgba(255,255,255,0.4)" stroke-width="2"/>
+                                <line x1="10" y1="10" x2="10" y2="90" stroke="rgba(255,255,255,0.4)" stroke-width="2"/>
+                            </svg>
+                        </div>
+                        <div class="card-overlay">
+                            <span class="card-tag">Investimentos</span>
+                        </div>
+                    </div>
+                    <div class="card-body">
+                        <h3>Como começar a investir mesmo ganhando pouco</h3>
+                        <p>Você não precisa de muito dinheiro pra dar os primeiros passos no mundo dos investimentos. Descubra por onde começar e quais opções fazem sentido pra quem está no início.</p>
+                        <span class="card-link">Ler artigo completo</span>
+                    </div>
+                </a>
+
+                <a href="economia-domestica.html" class="card">
+                    <div class="card-img-container">
+                        <div class="img-placeholder img-economia">
+                            <svg class="icone-svg" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <circle cx="50" cy="42" r="25" stroke="white" stroke-width="4" fill="none"/>
+                                <ellipse cx="50" cy="42" rx="8" ry="25" stroke="white" stroke-width="2" fill="none"/>
+                                <line x1="25" y1="42" x2="75" y2="42" stroke="white" stroke-width="2"/>
+                                <line x1="28" y1="32" x2="72" y2="32" stroke="rgba(255,255,255,0.5)" stroke-width="1.5"/>
+                                <line x1="28" y1="52" x2="72" y2="52" stroke="rgba(255,255,255,0.5)" stroke-width="1.5"/>
+                                <path d="M35 70 L35 80 L65 80 L65 70" stroke="white" stroke-width="3" stroke-linecap="round" fill="none"/>
+                                <line x1="42" y1="80" x2="42" y2="88" stroke="white" stroke-width="3" stroke-linecap="round"/>
+                                <line x1="58" y1="80" x2="58" y2="88" stroke="white" stroke-width="3" stroke-linecap="round"/>
+                                <line x1="38" y1="88" x2="62" y2="88" stroke="white" stroke-width="3" stroke-linecap="round"/>
+                            </svg>
+                        </div>
+                        <div class="card-overlay">
+                            <span class="card-tag">Economia</span>
+                        </div>
+                    </div>
+                    <div class="card-body">
+                        <h3>Organizando as finanças de casa sem complicação</h3>
+                        <p>Planilha, aplicativo ou caderno? Não importa a ferramenta, o que vale é o método. Veja como montar um controle financeiro que funciona na prática.</p>
+                        <span class="card-link">Ler artigo completo</span>
+                    </div>
+                </a>
+
+                <a href="mercado.html" class="card">
+                    <div class="card-img-container">
+                        <div class="img-placeholder img-mercado">
+                            <svg class="icone-svg" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <rect x="12" y="55" width="12" height="30" rx="2" fill="rgba(255,255,255,0.7)"/>
+                                <rect x="30" y="35" width="12" height="50" rx="2" fill="rgba(255,255,255,0.8)"/>
+                                <rect x="48" y="45" width="12" height="40" rx="2" fill="rgba(255,255,255,0.7)"/>
+                                <rect x="66" y="25" width="12" height="60" rx="2" fill="rgba(255,255,255,0.85)"/>
+                                <rect x="84" y="15" width="12" height="70" rx="2" fill="white"/>
+                                <line x1="5" y1="90" x2="100" y2="90" stroke="rgba(255,255,255,0.5)" stroke-width="2"/>
+                            </svg>
+                        </div>
+                        <div class="card-overlay">
+                            <span class="card-tag">Mercado</span>
+                        </div>
+                    </div>
+                    <div class="card-body">
+                        <h3>O que está acontecendo na economia em 2025</h3>
+                        <p>Selic, inflação, dólar... entenda o cenário econômico atual e como isso afeta o seu bolso e as suas decisões de investimento.</p>
+                        <span class="card-link">Ler artigo completo</span>
+                    </div>
+                </a>
+
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 FinançasPro. Todos os direitos reservados.</p>
+    </footer>
+
+    <script>
+        function toggleMenu() {
+            var nav = document.getElementById('menu-nav');
+            var overlay = document.getElementById('overlay-menu');
+            nav.classList.toggle('aberto');
+            overlay.classList.toggle('visivel');
+        }
+    </script>
+
+</body>
+</html>

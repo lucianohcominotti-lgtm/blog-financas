@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contato - FinançasPro</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header>
+        <div class="header-container">
+            <div class="logo">Finanças<span>Pro</span></div>
+
+            <button class="menu-toggle" onclick="toggleMenu()" aria-label="Abrir menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <nav id="menu-nav">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="investimentos.html">Investimentos</a></li>
+                    <li><a href="economia-domestica.html">Economia Doméstica</a></li>
+                    <li><a href="mercado.html">Mercado</a></li>
+                    <li><a href="contato.html" class="ativo">Contato</a></li>
+                </ul>
+            </nav>
+        </div>
+        <div class="overlay-menu" id="overlay-menu" onclick="toggleMenu()"></div>
+    </header>
+
+    <main>
+        <section class="page-banner">
+            <h1>Contato</h1>
+            <p>Manda sua opinião, sugestão ou dúvida</p>
+        </section>
+
+        <div class="contato-wrapper">
+            <h2>Fale Comigo</h2>
+            <p>Preencha o formulário abaixo com seus dados e sua mensagem. Vou receber direto no meu e-mail e respondo assim que possível.</p>
+
+            <form class="form-contato" action="https://formsubmit.co/luciano.hcominotti@gmail.com" method="POST">
+
+                <input type="hidden" name="_subject" value="Nova mensagem do blog FinançasPro">
+                <input type="hidden" name="_captcha" value="true">
+                <input type="hidden" name="_template" value="table">
+                <input type="hidden" name="_next" value="">
+                <input type="text" name="_honey" style="display:none">
+
+                <div class="form-group">
+                    <label for="nome">Nome completo</label>
+                    <input type="text" id="nome" name="nome" placeholder="Digite seu nome" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">E-mail</label>
+                    <input type="email" id="email" name="email" placeholder="seu@email.com" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="telefone">Telefone</label>
+                    <input type="tel" id="telefone" name="telefone" placeholder="(00) 00000-0000">
+                </div>
+
+                <div class="form-group">
+                    <label for="assunto">Assunto</label>
+                    <select id="assunto" name="assunto" required>
+                        <option value="" disabled selected>Selecione um assunto</option>
+                        <option value="Dúvida sobre investimentos">Dúvida sobre investimentos</option>
+                        <option value="Sugestão de conteúdo">Sugestão de conteúdo</option>
+                        <option value="Feedback sobre o blog">Feedback sobre o blog</option>
+                        <option value="Parceria">Parceria</option>
+                        <option value="Outro">Outro</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="mensagem">Sua mensagem</label>
+                    <textarea id="mensagem" name="mensagem" placeholder="Escreva aqui sua opinião, dúvida ou sugestão..." required></textarea>
+                </div>
+
+                <button type="submit" class="btn-enviar">Enviar Mensagem</button>
+            </form>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 FinançasPro. Todos os direitos reservados.</p>
+    </footer>
+
+    <script>
+        function toggleMenu() {
+            var nav = document.getElementById('menu-nav');
+            var overlay = document.getElementById('overlay-menu');
+            nav.classList.toggle('aberto');
+            overlay.classList.toggle('visivel');
+        }
+    </script>
+
+</body>
+</html>
